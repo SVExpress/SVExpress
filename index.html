@@ -3,26 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Logística Serra Verde</title>
-    <link rel="shortcut icon" href="assets/logicon.png">
+    <title>Servidor Serra Verde</title>
+    <link rel="shortcut icon" href="assets/sveicon.png">
     <link rel="stylesheet" href="style.css">
     <script src="main.js" defer></script>
 </head>
 <body>
 
-    <div id="loading-screen" class="screen">
+    <div id="heavy-loading" class="screen">
+        <div id="fade-bg"></div>
+        <img id="icon" src="assets/sveicon.png">
+    </div>
+    <div id="light-loading" class="screen">
         <div id="fade-bg"></div>
         <img id="icon" src="assets/sveicon.png">
     </div>
 
     <header>
-        <img src="assets/sveicon.png" id="header-logo">
-        <a href=""></a>
+        <a href=""><img src="assets/sveicon.png"  id="header-logo"></a>
     </header>
 
     <main>
-        <div id="functions-list">
-            
+        <div id="side-bar">
+            <input type="text" id="side-bar-search" class="text-input" placeholder="Pesquisar...">
+            <span></span>
+            <ul id="search-results">
+            </ul>
+        </div>
+        <div id="content-screen">
+
         </div>
     </main>
     
